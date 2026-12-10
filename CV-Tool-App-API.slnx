@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/CV-Tool-App-API/CV-Tool-App-API.csproj" Id="34f5247e-7f8e-45dc-b374-082f1db33811" />
+  <Project Path="src/CV-Tool-App-DB/CV-Tool-App-DB.csproj" Id="56e7b03e-9464-4f69-b202-bdf828aca2ef" />
+  <Project Path="src/CV-Tool-App-Services/CV-Tool-App-Services.csproj" Id="243f3d0b-f765-48e1-b785-eaae27449e77" />
+</Solution>

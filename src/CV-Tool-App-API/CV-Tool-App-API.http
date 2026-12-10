@@ -1,0 +1,6 @@
+@CV_Tool_App_API_HostAddress = https://localhost:5000
+
+GET {{CV_Tool_App_API_HostAddress}}/document/
+Accept: application/json
+
+###
